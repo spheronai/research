@@ -20,6 +20,7 @@ Raw data is too large for git. It is attached to the [releases](https://github.c
 | [Study 2, run one: camera move reader](2026-11-24-camera-move-reader/REPORT.md) | 2026-11-24, 1x H100 PCIe | Can a small model on top of Depth Anything 3 read a camera move well enough to re-shoot it? | [Hugging Face](https://huggingface.co/datasets/spheron/camera-move-cards) (`run1` config) |
 | [Study 2, run two: camera move reader](2026-11-25-camera-move-reader-2/REPORT.md) | 2026-11-24 to 25, 1x H100 PCIe | Does training on more kinds of motion make it beat Depth Anything 3 plus naming rules? | [Hugging Face](https://huggingface.co/datasets/spheron/camera-move-cards), or [one archive](https://github.com/spheronai/research/releases/download/2026.11.25/study2-camera-move-reader-dataset.tar.gz) |
 | [Study 3: GLM-5.3-Flash BF16 vs FP8 vs NVFP4](2026-11-26-swe-rebench-glm-quantization/REPORT.md) | 2026-11-26 to 27, 8x B200, vLLM 0.28.1rc1 | Does FP8 or NVFP4 cost a coding agent accuracy on fresh tasks? 111 SWE-rebench tasks, 5 runs each, paired against BF16. | per-trial results in the study folder (`results/trials_classified.csv`) |
+| [Study 4: Qwen3.8-27B thinking-mode quantization](2026-11-30-qwen38-27b-thinking-quantization/REPORT.md) | 2026-11-30 to 12-01, 1x RTX PRO 6000, vLLM 0.34.0 | Does 4-bit quantization break thinking mode? Paired BF16 vs FP8 vs NVFP4 vs INT4-AWQ (+ FP8 KV check) on AIME 24+25 (32K), MATH-500 (16K), and MMLU-Pro Hard-393, plus dense 11-level SLA sweep and active energy. | [Hugging Face](https://huggingface.co/datasets/spheron/qwen38-27b-thinking-quantization) (all 4,672 full thinking traces); derived CSVs in `results/` |
 
 Study 1 in one line: at a latency target of 20 tok/s per user and first token p95 under 2 s, the NVFP4 checkpoint served 700 output tok/s at 16 concurrent users against 101 tok/s at 4 users for BF16, and none of the three quantized checkpoints lost a statistically significant amount of accuracy.
 
@@ -27,7 +28,9 @@ Study 2 in one line, a negative result across both runs: no trained head beat De
 
 Study 3 in one line: neither FP8 nor NVFP4 lost measurable accuracy against BF16 for GLM-5.3-Flash as a coding agent (FP8 +0.4 points, NVFP4 +2.7, both 95% intervals above the -5 point margin and crossing zero), and NVFP4 used the least node time per resolved trial.
 
-Study pages: [study 1](https://www.spheron.network/research/qwen38-27b-fp8-vs-nvfp4-vs-awq/), [study 2](https://www.spheron.network/research/camera-move-reader-vs-depth-anything-3/), [study 3](https://www.spheron.network/research/glm53-flash-bf16-vs-fp8-vs-nvfp4-swe-rebench/).
+Study 4 in one line: on ultra-long 32K AIME thinking chains, every quantized checkpoint lost 5.8 to 7.5 points against BF16 (even official FP8 dropped 7.5 points) due to 32K length truncation rather than lower accuracy when finished (100% finished accuracy for BF16, NVFP4, and INT4-AWQ), while none lost measurable accuracy on 16K MATH-500 or MMLU-Pro Hard-393 and NVFP4 served 3.02x BF16's throughput at the dense SLA knee (1,559 vs 517 tok/s).
+
+Study pages: [study 1](https://www.spheron.network/research/qwen38-27b-fp8-vs-nvfp4-vs-awq/), [study 2](https://www.spheron.network/research/camera-move-reader-vs-depth-anything-3/), [study 3](https://www.spheron.network/research/glm53-flash-bf16-vs-fp8-vs-nvfp4-swe-rebench/), [study 4](https://www.spheron.network/research/qwen38-27b-thinking-quantization/).
 
 ## Related
 

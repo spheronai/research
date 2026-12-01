@@ -1,0 +1,130 @@
+benchmark,problem_id,arm,format,bf16_acc,arm_acc,bf16_tok,arm_tok,bf16_loop_or_trunc,arm_loop_or_trunc
+aime60,aime2024_62,B,FP8,1.0,0.0,24450.0,32768.0,0.0,1.0
+aime60,aime2024_62,C,NVFP4,1.0,0.5,24450.0,29417.5,0.0,0.5
+aime60,aime2024_62,D,INT4-AWQ,1.0,0.5,24450.0,28919.5,0.0,0.5
+aime60,aime2024_62,F,NVFP4 as shipped (FP8 KV),1.0,0.5,24450.0,28681.0,0.0,0.5
+aime60,aime2024_68,F,NVFP4 as shipped (FP8 KV),1.0,0.5,2181.5,3189.5,0.0,0.0
+aime60,aime2024_76,F,NVFP4 as shipped (FP8 KV),1.0,0.5,14070.0,24933.5,0.0,0.5
+aime60,aime2024_78,B,FP8,1.0,0.5,18840.0,32352.5,0.0,0.5
+aime60,aime2024_80,B,FP8,1.0,0.5,9544.5,22412.5,0.0,0.5
+aime60,aime2024_85,D,INT4-AWQ,1.0,0.5,16770.0,26930.0,0.0,0.5
+aime60,aime2025_13,C,NVFP4,1.0,0.5,24639.5,31147.5,0.0,0.5
+aime60,aime2025_13,D,INT4-AWQ,1.0,0.5,24639.5,29205.0,0.0,0.5
+aime60,aime2025_13,F,NVFP4 as shipped (FP8 KV),1.0,0.5,24639.5,30958.0,0.0,0.5
+aime60,aime2025_16,F,NVFP4 as shipped (FP8 KV),1.0,0.5,1463.5,1654.5,0.0,0.0
+aime60,aime2025_2,B,FP8,1.0,0.5,19414.5,25363.0,0.0,0.5
+aime60,aime2025_2,C,NVFP4,1.0,0.5,19414.5,32433.5,0.0,0.5
+aime60,aime2025_2,F,NVFP4 as shipped (FP8 KV),1.0,0.5,19414.5,26752.0,0.0,0.5
+aime60,aime2025_20,B,FP8,0.5,0.0,29805.5,32768.0,0.5,1.0
+aime60,aime2025_28,B,FP8,1.0,0.5,27440.5,29608.0,0.0,0.5
+aime60,aime2025_28,C,NVFP4,1.0,0.5,27440.5,28627.5,0.0,0.5
+aime60,aime2025_28,D,INT4-AWQ,1.0,0.5,27440.5,30321.0,0.0,0.5
+aime60,aime2025_28,F,NVFP4 as shipped (FP8 KV),1.0,0.0,27440.5,32768.0,0.0,1.0
+aime60,aime2025_29,B,FP8,1.0,0.5,25455.0,30359.5,0.0,0.5
+aime60,aime2025_29,C,NVFP4,1.0,0.5,25455.0,29924.5,0.0,0.5
+aime60,aime2025_29,D,INT4-AWQ,1.0,0.5,25455.0,30877.0,0.0,0.5
+aime60,aime2025_29,F,NVFP4 as shipped (FP8 KV),1.0,0.5,25455.0,32054.0,0.0,0.5
+aime60,aime2025_30,B,FP8,1.0,0.0,22764.0,32768.0,0.0,1.0
+aime60,aime2025_30,C,NVFP4,1.0,0.0,22764.0,32768.0,0.0,1.0
+aime60,aime2025_30,D,INT4-AWQ,1.0,0.0,22764.0,32768.0,0.0,1.0
+aime60,aime2025_4,B,FP8,1.0,0.5,1547.0,1846.5,0.0,0.0
+aime60,aime2025_9,C,NVFP4,1.0,0.5,20464.5,26334.0,0.0,0.5
+math500,test/algebra/1082.json,B,FP8,1.0,0.0,842.0,579.0,0.0,0.0
+math500,test/algebra/1082.json,C,NVFP4,1.0,0.0,842.0,668.0,0.0,0.0
+math500,test/algebra/1082.json,D,INT4-AWQ,1.0,0.0,842.0,628.0,0.0,0.0
+math500,test/counting_and_probability/181.json,F,NVFP4 as shipped (FP8 KV),1.0,0.0,5018.0,16384.0,0.0,1.0
+math500,test/counting_and_probability/71.json,D,INT4-AWQ,1.0,0.0,937.0,1170.0,0.0,0.0
+math500,test/counting_and_probability/731.json,C,NVFP4,1.0,0.0,15576.0,16384.0,0.0,1.0
+math500,test/geometry/686.json,B,FP8,1.0,0.0,9671.0,16384.0,0.0,1.0
+math500,test/geometry/817.json,B,FP8,1.0,0.0,15920.0,16384.0,0.0,1.0
+math500,test/geometry/817.json,D,INT4-AWQ,1.0,0.0,15920.0,16384.0,0.0,1.0
+math500,test/geometry/826.json,C,NVFP4,1.0,0.0,12780.0,16384.0,0.0,1.0
+math500,test/geometry/826.json,F,NVFP4 as shipped (FP8 KV),1.0,0.0,12780.0,16384.0,0.0,1.0
+math500,test/intermediate_algebra/1063.json,C,NVFP4,1.0,0.0,5742.0,8588.0,0.0,0.0
+math500,test/intermediate_algebra/1510.json,C,NVFP4,1.0,0.0,14375.0,16384.0,0.0,1.0
+math500,test/intermediate_algebra/190.json,F,NVFP4 as shipped (FP8 KV),1.0,0.0,6636.0,16384.0,0.0,1.0
+math500,test/intermediate_algebra/558.json,B,FP8,1.0,0.0,15920.0,16384.0,0.0,1.0
+math500,test/intermediate_algebra/558.json,C,NVFP4,1.0,0.0,15920.0,16384.0,0.0,1.0
+math500,test/intermediate_algebra/558.json,F,NVFP4 as shipped (FP8 KV),1.0,0.0,15920.0,16384.0,0.0,1.0
+math500,test/intermediate_algebra/960.json,B,FP8,1.0,0.0,13846.0,16384.0,0.0,1.0
+math500,test/intermediate_algebra/960.json,C,NVFP4,1.0,0.0,13846.0,16384.0,0.0,1.0
+math500,test/prealgebra/1139.json,C,NVFP4,1.0,0.0,7433.0,16384.0,0.0,1.0
+math500,test/precalculus/1133.json,D,INT4-AWQ,1.0,0.0,8463.0,16384.0,0.0,1.0
+math500,test/precalculus/1201.json,B,FP8,1.0,0.0,12731.0,2028.0,0.0,0.0
+math500,test/precalculus/1202.json,B,FP8,1.0,0.0,12809.0,16384.0,0.0,1.0
+math500,test/precalculus/1202.json,C,NVFP4,1.0,0.0,12809.0,16384.0,0.0,1.0
+math500,test/precalculus/1202.json,D,INT4-AWQ,1.0,0.0,12809.0,16384.0,0.0,1.0
+math500,test/precalculus/1202.json,F,NVFP4 as shipped (FP8 KV),1.0,0.0,12809.0,16384.0,0.0,1.0
+math500,test/precalculus/398.json,C,NVFP4,1.0,0.0,4561.0,4610.0,0.0,0.0
+math500,test/precalculus/398.json,D,INT4-AWQ,1.0,0.0,4561.0,5147.0,0.0,0.0
+math500,test/precalculus/398.json,F,NVFP4 as shipped (FP8 KV),1.0,0.0,4561.0,5451.0,0.0,0.0
+mmlu_pro_hard,10497,B,FP8,1.0,0.0,1598.0,773.0,0.0,0.0
+mmlu_pro_hard,10497,D,INT4-AWQ,1.0,0.0,1598.0,1039.0,0.0,0.0
+mmlu_pro_hard,10775,D,INT4-AWQ,1.0,0.0,9260.0,9972.0,0.0,0.0
+mmlu_pro_hard,10790,B,FP8,1.0,0.0,15934.0,8276.0,0.0,0.0
+mmlu_pro_hard,10790,D,INT4-AWQ,1.0,0.0,15934.0,16384.0,0.0,1.0
+mmlu_pro_hard,10799,B,FP8,1.0,0.0,2276.0,16384.0,0.0,1.0
+mmlu_pro_hard,10830,B,FP8,1.0,0.0,754.0,858.0,0.0,0.0
+mmlu_pro_hard,10830,D,INT4-AWQ,1.0,0.0,754.0,314.0,0.0,0.0
+mmlu_pro_hard,10907,B,FP8,1.0,0.0,8721.0,7463.0,0.0,0.0
+mmlu_pro_hard,11297,C,NVFP4,1.0,0.0,12583.0,16384.0,0.0,1.0
+mmlu_pro_hard,11297,D,INT4-AWQ,1.0,0.0,12583.0,16384.0,0.0,1.0
+mmlu_pro_hard,11302,C,NVFP4,1.0,0.0,12496.0,16384.0,0.0,1.0
+mmlu_pro_hard,11302,D,INT4-AWQ,1.0,0.0,12496.0,16384.0,0.0,1.0
+mmlu_pro_hard,11319,D,INT4-AWQ,1.0,0.0,5274.0,6707.0,0.0,0.0
+mmlu_pro_hard,11332,D,INT4-AWQ,1.0,0.0,2588.0,1631.0,0.0,0.0
+mmlu_pro_hard,11334,C,NVFP4,1.0,0.0,4803.0,16384.0,0.0,1.0
+mmlu_pro_hard,11334,D,INT4-AWQ,1.0,0.0,4803.0,16384.0,0.0,1.0
+mmlu_pro_hard,11342,B,FP8,1.0,0.0,13848.0,16384.0,0.0,1.0
+mmlu_pro_hard,11342,C,NVFP4,1.0,0.0,13848.0,16384.0,0.0,1.0
+mmlu_pro_hard,11342,D,INT4-AWQ,1.0,0.0,13848.0,16384.0,0.0,1.0
+mmlu_pro_hard,11343,D,INT4-AWQ,1.0,0.0,11915.0,16384.0,0.0,1.0
+mmlu_pro_hard,11419,B,FP8,1.0,0.0,10280.0,16384.0,0.0,1.0
+mmlu_pro_hard,11419,C,NVFP4,1.0,0.0,10280.0,16384.0,0.0,1.0
+mmlu_pro_hard,139,D,INT4-AWQ,1.0,0.0,14765.0,16384.0,0.0,1.0
+mmlu_pro_hard,1989,C,NVFP4,1.0,0.0,3836.0,1080.0,0.0,0.0
+mmlu_pro_hard,2001,C,NVFP4,1.0,0.0,3427.0,3972.0,0.0,0.0
+mmlu_pro_hard,2045,B,FP8,1.0,0.0,11129.0,16384.0,0.0,1.0
+mmlu_pro_hard,2045,C,NVFP4,1.0,0.0,11129.0,5744.0,0.0,0.0
+mmlu_pro_hard,2045,D,INT4-AWQ,1.0,0.0,11129.0,1127.0,0.0,0.0
+mmlu_pro_hard,2835,C,NVFP4,1.0,0.0,10316.0,16384.0,0.0,1.0
+mmlu_pro_hard,2861,B,FP8,1.0,0.0,5848.0,14180.0,0.0,0.0
+mmlu_pro_hard,2861,C,NVFP4,1.0,0.0,5848.0,11776.0,0.0,0.0
+mmlu_pro_hard,2904,C,NVFP4,1.0,0.0,5807.0,852.0,0.0,0.0
+mmlu_pro_hard,3602,D,INT4-AWQ,1.0,0.0,7269.0,16384.0,0.0,1.0
+mmlu_pro_hard,4770,B,FP8,1.0,0.0,3536.0,10011.0,0.0,0.0
+mmlu_pro_hard,4770,C,NVFP4,1.0,0.0,3536.0,393.0,0.0,0.0
+mmlu_pro_hard,4790,B,FP8,1.0,0.0,3274.0,6287.0,0.0,0.0
+mmlu_pro_hard,5061,C,NVFP4,1.0,0.0,4340.0,1261.0,0.0,0.0
+mmlu_pro_hard,5076,B,FP8,1.0,0.0,12774.0,7670.0,0.0,0.0
+mmlu_pro_hard,5076,C,NVFP4,1.0,0.0,12774.0,12433.0,0.0,0.0
+mmlu_pro_hard,5076,D,INT4-AWQ,1.0,0.0,12774.0,13830.0,0.0,0.0
+mmlu_pro_hard,5158,B,FP8,1.0,0.0,3624.0,2982.0,0.0,0.0
+mmlu_pro_hard,5158,C,NVFP4,1.0,0.0,3624.0,6052.0,0.0,0.0
+mmlu_pro_hard,5158,D,INT4-AWQ,1.0,0.0,3624.0,1740.0,0.0,0.0
+mmlu_pro_hard,5171,B,FP8,1.0,0.0,11855.0,6566.0,0.0,0.0
+mmlu_pro_hard,5171,C,NVFP4,1.0,0.0,11855.0,7672.0,0.0,0.0
+mmlu_pro_hard,5171,D,INT4-AWQ,1.0,0.0,11855.0,14120.0,0.0,0.0
+mmlu_pro_hard,6026,B,FP8,1.0,0.0,8420.0,13500.0,0.0,0.0
+mmlu_pro_hard,6049,C,NVFP4,1.0,0.0,6611.0,903.0,0.0,0.0
+mmlu_pro_hard,6049,D,INT4-AWQ,1.0,0.0,6611.0,1582.0,0.0,0.0
+mmlu_pro_hard,6072,B,FP8,1.0,0.0,13479.0,10322.0,0.0,0.0
+mmlu_pro_hard,6072,C,NVFP4,1.0,0.0,13479.0,4072.0,0.0,0.0
+mmlu_pro_hard,6088,C,NVFP4,1.0,0.0,13651.0,16384.0,0.0,1.0
+mmlu_pro_hard,6093,B,FP8,1.0,0.0,3203.0,3865.0,0.0,0.0
+mmlu_pro_hard,6093,C,NVFP4,1.0,0.0,3203.0,5768.0,0.0,0.0
+mmlu_pro_hard,6093,D,INT4-AWQ,1.0,0.0,3203.0,8562.0,0.0,0.0
+mmlu_pro_hard,6945,B,FP8,1.0,0.0,4089.0,16384.0,0.0,1.0
+mmlu_pro_hard,7755,B,FP8,1.0,0.0,13145.0,5296.0,0.0,0.0
+mmlu_pro_hard,7755,C,NVFP4,1.0,0.0,13145.0,1949.0,0.0,0.0
+mmlu_pro_hard,7755,D,INT4-AWQ,1.0,0.0,13145.0,1544.0,0.0,0.0
+mmlu_pro_hard,7766,D,INT4-AWQ,1.0,0.0,1433.0,1155.0,0.0,0.0
+mmlu_pro_hard,880,C,NVFP4,1.0,0.0,6680.0,16384.0,0.0,1.0
+mmlu_pro_hard,880,D,INT4-AWQ,1.0,0.0,6680.0,16384.0,0.0,1.0
+mmlu_pro_hard,885,B,FP8,1.0,0.0,12573.0,16384.0,0.0,1.0
+mmlu_pro_hard,885,C,NVFP4,1.0,0.0,12573.0,4070.0,0.0,0.0
+mmlu_pro_hard,920,B,FP8,1.0,0.0,10818.0,16384.0,0.0,1.0
+mmlu_pro_hard,946,B,FP8,1.0,0.0,14999.0,16384.0,0.0,1.0
+mmlu_pro_hard,946,C,NVFP4,1.0,0.0,14999.0,3554.0,0.0,0.0
+mmlu_pro_hard,946,D,INT4-AWQ,1.0,0.0,14999.0,16384.0,0.0,1.0
+mmlu_pro_hard,965,B,FP8,1.0,0.0,14404.0,16384.0,0.0,1.0
