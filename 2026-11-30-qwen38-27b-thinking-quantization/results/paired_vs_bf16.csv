@@ -1,0 +1,14 @@
+arm,format,vs_arm,benchmark,paired_n,acc_delta_pts,acc_ci_lo,acc_ci_hi,verdict,loop_or_trunc_delta_pts,loop_or_trunc_ci_lo,loop_or_trunc_ci_hi,tokens_delta,tokens_ci_lo,tokens_ci_hi,tokens_ratio,tokens_ratio_lo,tokens_ratio_hi,tokens_ratio_both_correct,both_correct_n
+B,FP8,A,aime60,60,-7.5,-15.0,-0.833,loss,6.667,0.0,13.333,936.7,-27.3,1972.0,1.0717,0.9979,1.1525,1.049,52
+C,NVFP4,A,aime60,60,-6.667,-11.667,-2.5,loss,6.667,2.5,11.667,1116.4,228.1,2043.6,1.0855,1.0177,1.1588,1.0671,54
+D,INT4-AWQ,A,aime60,60,-5.833,-10.833,-1.667,loss,5.833,1.667,10.833,3.6,-937.0,947.2,1.0003,0.9265,1.0734,0.9552,54
+F,NVFP4 as shipped (FP8 KV),A,aime60,60,-7.5,-12.5,-2.5,loss,5.833,1.667,10.833,738.1,-172.2,1658.5,1.0565,0.987,1.1317,1.0246,54
+F,NVFP4 as shipped (FP8 KV),C,aime60,60,-0.833,-5.0,4.167,inconclusive,-0.833,-5.833,3.333,-378.3,-1264.2,530.5,0.9733,0.9141,1.0402,0.9408,53
+B,FP8,A,math500,500,0.0,-1.4,1.4,no measurable loss,0.2,-1.0,1.4,4.0,-149.3,156.5,1.0018,0.9334,1.0746,1.0204,476
+C,NVFP4,A,math500,500,-0.4,-2.0,1.2,no measurable loss,0.4,-1.0,1.8,-21.7,-156.9,111.4,0.99,0.9305,1.0532,0.9877,473
+D,INT4-AWQ,A,math500,500,0.0,-1.4,1.4,no measurable loss,-0.2,-1.2,0.8,-59.6,-195.1,69.2,0.9724,0.9144,1.0342,0.9888,477
+F,NVFP4 as shipped (FP8 KV),A,math500,500,0.0,-1.4,1.4,no measurable loss,0.2,-1.0,1.4,58.4,-75.5,194.7,1.027,0.9664,1.093,1.0344,477
+F,NVFP4 as shipped (FP8 KV),C,math500,500,0.4,-0.8,1.8,no measurable loss,-0.2,-1.4,0.8,80.1,-46.7,209.1,1.0375,0.9789,1.1003,1.0256,477
+B,FP8,A,mmlu_pro_hard,393,1.018,-2.545,4.58,no measurable loss,-0.254,-4.071,3.562,-59.4,-505.2,380.9,0.9927,0.9402,1.0481,1.1399,107
+C,NVFP4,A,mmlu_pro_hard,393,2.799,-1.018,6.616,no measurable loss,-2.799,-6.616,1.018,-494.8,-958.6,-32.7,0.9395,0.8866,0.996,1.0586,106
+D,INT4-AWQ,A,mmlu_pro_hard,393,0.254,-3.053,3.817,no measurable loss,1.527,-2.29,5.344,-260.7,-709.0,185.5,0.9681,0.9151,1.0234,0.9612,107
