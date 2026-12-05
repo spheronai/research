@@ -1,0 +1,10 @@
+benchmark,arm,reasoning_effort,temperature,n_tasks,n_passed,pass_rate_pct,n_timeouts,n_nonzero_exit,mean_tools,median_tools,mean_gen_tokens,median_gen_tokens,mean_reasoning_tokens,median_reasoning_tokens,mean_output_tokens,median_output_tokens,mean_wall_sec,median_wall_sec,solved_mean_gen_tokens,solved_median_gen_tokens,solved_mean_tools,solved_mean_wall_sec
+terminal-bench-2.1-89,base_none,none,0.8,89,34,38.2,21,20,17.49,10,19611.1,4486,15585.9,2079,4025.2,1856,773.1,572.9,11563.9,5202.0,18.71,300.5
+terminal-bench-2.1-89,base_high,high,1.0,89,38,42.7,7,27,29.08,20,31737.8,23483,25224.2,17582,6513.6,4659,654.3,536.9,22073.7,19371.5,24.87,443.3
+terminal-bench-2.1-89,adapter_step70_none,none,0.8,89,39,43.82,13,24,19.16,12,19912.5,5294,15421.6,2656,4490.9,2063,666.8,362.9,12624.8,5370,20.62,339.0
+terminal-bench-2.1-heldout49,base_none,none,0.8,49,19,38.78,13,9,17.8,10,23001.6,7323,18321.3,3123,4680.3,2060,881.2,777.1,14301,7400,19.74,361.3
+terminal-bench-2.1-heldout49,adapter_step70_none,none,0.8,49,21,42.86,9,11,19.59,10,22105.8,5370,16975.7,2817,5130.2,2063,753.0,480.8,10910.3,5370,18.14,261.4
+swe-rebench-v2.1-valid45,base_none,none,0.8,45,35,77.78,0,6,31.33,23,10539.7,6156,5878.2,2515,4661.5,3852,588.0,623.0,10150.5,6044,29.09,542.8
+swe-rebench-v2.1-valid45,adapter_step70_none,none,0.8,45,33,73.33,0,7,32.47,22,13294.5,6090,8464.8,2678,4829.6,3184,337.0,234.9,10631.8,4234,27.21,245.4
+swe-rebench-v2.1-all50,base_none,none,0.8,50,35,70.0,0,11,28.2,21.0,9485.7,5571.0,5290.4,1869.0,4195.4,2804.5,535.2,605.1,10150.5,6044,29.09,542.8
+swe-rebench-v2.1-all50,adapter_step70_none,none,0.8,50,33,66.0,0,12,29.22,19.5,11965.0,4306.5,7618.4,1788.5,4346.7,2541.5,309.6,194.3,10631.8,4234,27.21,245.4

@@ -1,0 +1,13 @@
+concurrency,label,model_arm,speculative,n_reqs,total_tokens,wall_sec,agg_tok_per_s,mean_req_tok_per_s,accept_len,accept_rate
+1,Base (no-spec),base,0,4,2048,20.248,101.1,111.3,,
+1,Base + DSpark,base,1,4,2048,7.84,261.2,262.4,2.52,0.217
+1,Adapter (no-spec),adapter_step70,0,4,2048,18.019,113.7,113.7,,
+1,Adapter + DSpark,adapter_step70,1,4,2048,9.558,214.3,214.5,2.36,0.195
+4,Base (no-spec),base,0,8,4096,8.923,459.0,114.9,,
+4,Base + DSpark,base,1,8,4096,8.956,457.3,135.7,2.54,0.22
+4,Adapter (no-spec),adapter_step70,0,8,4096,10.525,389.2,97.4,,
+4,Adapter + DSpark,adapter_step70,1,8,4096,6.794,602.9,156.6,2.45,0.207
+16,Base (no-spec),base,0,16,8192,9.276,883.2,55.4,,
+16,Base + DSpark,base,1,16,8192,4.616,1774.8,119.9,2.48,0.212
+16,Adapter (no-spec),adapter_step70,0,16,8192,7.075,1157.9,72.7,,
+16,Adapter + DSpark,adapter_step70,1,16,8192,5.466,1498.7,102.4,2.39,0.198

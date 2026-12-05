@@ -1,0 +1,5 @@
+benchmark,arm,reasoning_effort,temperature,n_tasks,n_passed,pass_rate_pct,n_timeouts,n_nonzero_exit,mean_tools,median_tools,mean_gen_tokens,median_gen_tokens,mean_reasoning_tokens,median_reasoning_tokens,mean_output_tokens,median_output_tokens,mean_wall_sec,median_wall_sec,solved_mean_gen_tokens,solved_median_gen_tokens,solved_mean_tools,solved_mean_wall_sec
+terminal-bench-2.1-gateb40,base_none,none,0.8,40,15,37.5,8,11,17.12,11.5,15457.6,3664.5,12235.0,1573.5,3222.7,1749.5,640.7,324.2,8096.9,4823,17.4,223.4
+terminal-bench-2.1-gateb40,step60_none,none,0.8,40,15,37.5,7,14,24.07,14.0,19887.3,7653.5,14767.6,3405.5,5119.7,2428.5,724.9,474.4,14552.7,12265,35.27,511.9
+terminal-bench-2.1-gateb40,step70_none,none,0.8,40,18,45.0,4,13,18.62,14.5,17225.7,4806.0,13517.9,2419.5,3707.8,2106.0,561.2,325.5,14624.9,5614.5,23.5,429.6
+terminal-bench-2.1-gateb40,step76_none,none,0.8,40,15,37.5,7,12,17.23,10.0,18340.2,5953.5,15255.9,2893.0,3084.3,2242.5,648.3,368.1,12497.7,6046,20.33,351.9
