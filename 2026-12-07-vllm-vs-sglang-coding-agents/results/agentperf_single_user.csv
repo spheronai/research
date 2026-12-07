@@ -1,0 +1,22 @@
+group,arm,label,model,engine,spec_decode,repeat,phase,turns_ok,failed_turns,output_tokens,prompt_tokens,cached_prompt_tokens,cache_hit_pct,wall_s,e2e_tok_s,decode_tok_s,ttft_p50_ms,ttft_p90_ms
+A,A1,vLLM 0.34.0 (bs=64),Qwen3-Coder-30B-A3B-Instruct-FP8,vllm,none,1,cold_warmup,168,0,30883,2506791,2331456,93.01,159.81,193.79,212.77,62.03,0
+A,A1,vLLM 0.34.0 (bs=64),Qwen3-Coder-30B-A3B-Instruct-FP8,vllm,none,2,warm,168,0,30883,2506791,2331520,93.01,159.12,194.72,212.75,60.89,0
+A,A1,vLLM 0.34.0 (bs=64),Qwen3-Coder-30B-A3B-Instruct-FP8,vllm,none,3,warm,168,0,30883,2506791,2331456,93.01,159.13,194.7,212.67,61.43,0
+A,A2,vLLM 0.34.0 (bs=16),Qwen3-Coder-30B-A3B-Instruct-FP8,vllm,none,1,cold_warmup,168,0,30883,2506791,2335728,93.18,160.5,193.04,211.76,59.46,0
+A,A2,vLLM 0.34.0 (bs=16),Qwen3-Coder-30B-A3B-Instruct-FP8,vllm,none,2,warm,168,0,30883,2506791,2335728,93.18,159.75,193.93,211.81,59.14,0
+A,A2,vLLM 0.34.0 (bs=16),Qwen3-Coder-30B-A3B-Instruct-FP8,vllm,none,3,warm,168,0,30883,2506791,2335728,93.18,159.84,193.82,211.79,57.96,0
+A,A4,SGLang 1.0.0 (Radix),Qwen3-Coder-30B-A3B-Instruct-FP8,sglang,none,1,cold_warmup,168,0,30883,2464455,2295698,93.15,145.45,213.05,228.75,37.75,0
+A,A4,SGLang 1.0.0 (Radix),Qwen3-Coder-30B-A3B-Instruct-FP8,sglang,none,2,warm,168,0,30883,2464455,2295705,93.15,145.47,213.03,228.46,37.04,0
+A,A4,SGLang 1.0.0 (Radix),Qwen3-Coder-30B-A3B-Instruct-FP8,sglang,none,3,warm,168,0,30883,2464455,2295655,93.15,145.23,213.29,228.7,37.27,0
+B,B1,vLLM (no-spec),Inkling-2-Mini,vllm,none,1,cold_warmup,168,0,30883,2732462,2515072,92.04,230.46,134.12,145.84,86.19,0
+B,B1,vLLM (no-spec),Inkling-2-Mini,vllm,none,2,warm,168,0,30883,2732462,2515072,92.04,228.39,135.33,145.81,79.21,0
+B,B1,vLLM (no-spec),Inkling-2-Mini,vllm,none,3,warm,168,0,30883,2732462,2515072,92.04,228.47,135.33,145.82,81.26,0
+B,B2,vLLM + DSpark k=7,Inkling-2-Mini,vllm,dspark_k7,1,cold_warmup,168,0,30883,2732462,2515072,92.04,71.64,431.79,585.93,86.95,0
+B,B2,vLLM + DSpark k=7,Inkling-2-Mini,vllm,dspark_k7,2,warm,168,0,30883,2732462,2515072,92.04,74.72,414.22,540.01,84.85,0
+B,B2,vLLM + DSpark k=7,Inkling-2-Mini,vllm,dspark_k7,3,warm,168,0,30883,2732462,2515072,92.04,74.04,417.96,546.32,83.38,0
+B,B3,SGLang (no-spec),Inkling-2-Mini,sglang,none,1,cold_warmup,168,0,30883,2732462,2394304,87.62,201.72,153.24,174.01,100.64,0
+B,B3,SGLang (no-spec),Inkling-2-Mini,sglang,none,2,warm,168,0,30883,2732462,2394368,87.63,201.65,153.32,174.02,99.56,0
+B,B3,SGLang (no-spec),Inkling-2-Mini,sglang,none,3,warm,168,0,30883,2732462,2394368,87.63,202.14,152.97,174.03,102.35,0
+B,B4,SGLang + DSpark k=7,Inkling-2-Mini,sglang,dspark_k7,1,cold_warmup,168,0,30883,2732462,2394368,87.63,86.12,359.32,526.44,100.75,0
+B,B4,SGLang + DSpark k=7,Inkling-2-Mini,sglang,dspark_k7,2,warm,168,0,30883,2732462,2394368,87.63,82.56,374.78,537.21,99.61,0
+B,B4,SGLang + DSpark k=7,Inkling-2-Mini,sglang,dspark_k7,3,warm,168,0,30883,2732462,2394304,87.62,83.29,371.48,530.18,99.1,0
