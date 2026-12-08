@@ -1,0 +1,7 @@
+arm,label,engine,concurrency,request_count,ttft_p50_ms,ttft_p90_ms,user_tok_s_p50,user_tok_s_avg,gpu_out_tok_s,avg_gpu_power_w
+A1,vLLM 0.34.0 (bs=64),vllm,1,16,75.23,77.58,247.41,247.26,230.78,280.65
+A1,vLLM 0.34.0 (bs=64),vllm,16,32,464.93,973.81,107.99,109.7,1419.75,534.58
+A1,vLLM 0.34.0 (bs=64),vllm,32,64,489.68,1650.0,67.29,73.02,1869.14,610.96
+A4,SGLang 1.0.0 (Radix),sglang,1,16,75.63,78.36,267.86,267.82,248.21,324.55
+A4,SGLang 1.0.0 (Radix),sglang,16,32,614.34,958.58,115.71,116.73,1449.75,564.12
+A4,SGLang 1.0.0 (Radix),sglang,32,64,1105.5,1835.12,79.04,80.97,1887.58,621.25

@@ -1,0 +1,15 @@
+=== DATE ===
+2026-12-07T12:01:01Z
+=== UNAME ===
+Linux h200-node 6.8.0-149-generic #149-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:21:10 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+=== GPU ===
+name, driver_version, memory.total [MiB], pcie.link.gen.max, pcie.link.width.max
+NVIDIA H200, 580.196.11, 143771 MiB, 5, 16
+=== DOCKER IMAGES ===
+vllm/vllm-openai:v0.34.0 -> vllm/vllm-openai@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1
+vllm/vllm-openai@sha256:3f80650e404965216b36042caca709598d4163342366d86c4247a06541eca81d -> vllm/vllm-openai@sha256:3f80650e404965216b36042caca709598d4163342366d86c4247a06541eca81d
+lmsysorg/sglang:v1.0.0-cu130 -> lmsysorg/sglang@sha256:02dea624d027bf1ecd8bbab4638b7c8481f8bb90a882c5b187e609c6b7110c97
+lmsysorg/sglang:inkling-2-mini -> lmsysorg/sglang@sha256:efac853b46811ccb760545b7b29e7119bdf907537ccf6e863fac3011fe8b98de
+=== HARNESS VERSIONS ===
+1.0.7
+agentperf-local 0.4.0
