@@ -114,21 +114,31 @@ def strip_png_text_chunks(png_path: Path):
 def brand_lockup(fig, tag: str, title: str, subtitle: str, footer_text: str):
     w, h = fig.get_size_inches() * fig.dpi
     s.frame(fig)
-    # Top-left tag + title + subtitle
-    mx = 40.0 / w
-    fig.text(mx, 1.0 - 34.0 / h, tag.upper(), fontfamily=[s.MONO, "Menlo"], fontsize=8.5, color=s.INK_DIM, va="top")
-    fig.text(mx, 1.0 - 60.0 / h, title, fontsize=16.5, fontweight="bold", color=s.INK, va="top")
-    fig.text(mx, 1.0 - 94.0 / h, subtitle, fontsize=10.5, color=s.INK_MUTED, va="top")
+    # Generous editorial margins & vertical rhythm (SF Pro Display + OCR A Std)
+    margin_px = 58.0
+    mx = margin_px / w
+    fig.text(
+        mx, 1.0 - 46.0 / h, tag.upper(),
+        fontfamily=[s.MONO, "Menlo"], fontsize=9.0, color=s.INK_DIM, va="top",
+    )
+    fig.text(
+        mx, 1.0 - 86.0 / h, title,
+        fontsize=19.5, fontweight="normal", color=s.INK, va="top",
+    )
+    fig.text(
+        mx, 1.0 - 140.0 / h, subtitle,
+        fontsize=11.0, fontweight="normal", color=s.INK_MUTED, va="top",
+    )
 
     # Top-right official vector Spheron logo + small RESEARCH
-    logo_w_px = 104.0
+    logo_w_px = 108.0
     logo_h_px = logo_w_px * (85.0 / 244.0)
-    right_margin_px = 40.0
-    research_w_px = 82.0
-    gap_px = 8.0
+    right_margin_px = margin_px
+    research_w_px = 92.0
+    gap_px = 10.0
     x_right = 1.0 - right_margin_px / w
     x0 = (w - right_margin_px - research_w_px - gap_px - logo_w_px) / w
-    y_top = 1.0 - 24.0 / h
+    y_top = 1.0 - 38.0 / h
     y0 = y_top - logo_h_px / h
     ax_logo = fig.add_axes([x0, y0, logo_w_px / w, logo_h_px / h])
     ax_logo.set_xlim(0, 244)
@@ -140,11 +150,11 @@ def brand_lockup(fig, tag: str, title: str, subtitle: str, footer_text: str):
     baseline_y = y0 + (logo_h_px / h) * (1.0 - 53.9 / 85.0)
     fig.text(
         x_right, baseline_y, "RESEARCH",
-        fontfamily=[s.MONO, "Menlo"], fontsize=7.0, color=s.INK_MUTED,
+        fontfamily=[s.MONO, "Menlo"], fontsize=7.4, color=s.INK_MUTED,
         va="baseline", ha="right",
     )
-    # Right-aligned footer (keeps bottom-left clear)
-    fig.text(x_right, 24.0 / h, footer_text, fontsize=8.5, color=s.INK_DIM, va="bottom", ha="right")
+    # Right-aligned footer with generous bottom breathing room
+    fig.text(x_right, 34.0 / h, footer_text, fontsize=8.8, color=s.INK_DIM, va="bottom", ha="right")
 
 
 def save_chart(fig, stem: str):
@@ -161,7 +171,7 @@ def save_chart(fig, stem: str):
 # CHART 1: Pareto Frontier + TTFT vs Synthetic Control (Qwen3-Coder-30B-A3B-FP8)
 # =============================================================================
 def chart1_pareto():
-    fig = plt.figure(figsize=(11.5, 6.2), dpi=160)
+    fig = plt.figure(figsize=(11.5, 6.6), dpi=160)
     brand_lockup(
         fig,
         "STUDY 6  /  QWEN3-CODER-30B-A3B-FP8 ON 1X H200 (BF16 KV)",
@@ -171,10 +181,10 @@ def chart1_pareto():
     )
 
     # Left: Pareto Frontier (p50 user decode tok/s vs GPU output tok/s)
-    ax1 = fig.add_axes([0.075, 0.16, 0.41, 0.56])
+    ax1 = fig.add_axes([0.082, 0.165, 0.392, 0.515])
     s.style_ax(ax1)
     ax1.grid(True, which="major", axis="both", color=s.GRID, linewidth=0.8)
-    ax1.set_title("Interactivity vs. GPU throughput (C = 4, 16, 32, 48)", loc="left", fontsize=11, color=s.INK, pad=10)
+    ax1.set_title("Interactivity vs. GPU throughput (C = 4, 16, 32, 48)", loc="left", fontsize=11.5, color=s.INK, pad=16)
 
     # Data (median across repeats)
     # A1: vLLM 0.34 bs=64
@@ -201,19 +211,19 @@ def chart1_pareto():
     ax1.annotate("C=32", (26.6, 181.4), xytext=(33, 184), fontsize=8.0, color=s.BLUE)
     ax1.annotate("C=48\n131 tok/s", (11.5, 130.7), xytext=(22, 126), fontsize=8.2, color=s.SKY, fontweight="bold")
     ax1.annotate("C=48 (89)", (9.1, 89.2), xytext=(17, 74), fontsize=7.8, color=s.INK_MUTED)
-    ax1.annotate("C=4", (166.0, 90.9), xytext=(154, 102), fontsize=8.0, color=s.BLUE)
-    ax1.annotate("C=4", (95.9, 150.6), xytext=(105, 148), fontsize=8.0, color=s.SKY)
+    ax1.annotate("C=4", (166.0, 90.9), xytext=(166, 106), ha="center", fontsize=8.2, color=s.BLUE)
+    ax1.annotate("C=4", (95.9, 150.6), xytext=(106, 148), fontsize=8.2, color=s.SKY)
 
     ax1.set_xlim(0, 182)
     ax1.set_ylim(60, 240)
-    ax1.set_xlabel("Median per-user decode speed (tok/s/user)", fontsize=9.5)
-    ax1.set_ylabel("Aggregate GPU output (tok/s)", fontsize=9.5)
-    ax1.legend(loc="lower right", fontsize=8.2, labelcolor=s.INK)
+    ax1.set_xlabel("Median per-user decode speed (tok/s/user)", fontsize=9.5, labelpad=8)
+    ax1.set_ylabel("Aggregate GPU output (tok/s)", fontsize=9.5, labelpad=8)
+    ax1.legend(loc="upper right", fontsize=8.2, labelcolor=s.INK)
 
     # Right: Median TTFT (ms) grouped bars across C=4, 16, 32, 48
-    ax2 = fig.add_axes([0.56, 0.16, 0.40, 0.56])
+    ax2 = fig.add_axes([0.562, 0.165, 0.392, 0.515])
     s.style_ax(ax2)
-    ax2.set_title("Median time to first token (ms, lower is better)", loc="left", fontsize=11, color=s.INK, pad=10)
+    ax2.set_title("Median time to first token (ms, lower is better)", loc="left", fontsize=11.5, color=s.INK, pad=16)
 
     concs = ["C=4", "C=16", "C=32", "C=48"]
     x = np.arange(len(concs))
@@ -233,17 +243,17 @@ def chart1_pareto():
             ax2.text(bar.get_x() + bar.get_width() / 2, v + 65, lbl, ha="center", va="bottom", fontsize=7.8, color=col)
 
     # Callout box (square 0px corners!) for Synthetic Random tie
-    rect = Rectangle((0.03, 0.68), 0.72, 0.27, transform=ax2.transAxes, facecolor=CARD_BG, edgecolor=CARD_EDGE, linewidth=1.0, zorder=5)
+    rect = Rectangle((0.03, 0.64), 0.74, 0.31, transform=ax2.transAxes, facecolor=CARD_BG, edgecolor=CARD_EDGE, linewidth=1.0, zorder=5)
     ax2.add_patch(rect)
     ax2.text(
-        0.055, 0.90,
+        0.06, 0.90,
         "SYNTHETIC RANDOM CONTROL (0% OVERLAP)",
-        transform=ax2.transAxes, fontfamily=[s.MONO, "Menlo"], fontsize=7.2, color=s.INK_DIM, va="top", zorder=6,
+        transform=ax2.transAxes, fontfamily=[s.MONO, "Menlo"], fontsize=7.4, color=s.INK_DIM, va="top", zorder=6,
     )
     ax2.text(
-        0.055, 0.82,
+        0.06, 0.81,
         "C=16: 1,420 vs 1,450 tok/s (+2.1%)\nC=32: 1,869 vs 1,888 tok/s (+1.0%)\nAgentX C=16: SGLang cuts TTFT 1.78x (p<0.001).",
-        transform=ax2.transAxes, fontsize=7.8, color=s.INK_MUTED, va="top", linespacing=1.35, zorder=6,
+        transform=ax2.transAxes, fontsize=7.8, color=s.INK_MUTED, va="top", linespacing=1.42, zorder=6,
     )
 
     ax2.set_xticks(x)
@@ -258,19 +268,19 @@ def chart1_pareto():
 # CHART 2: 96 GiB Idle Host-RAM Rescue (vLLM OffloadingConnector vs SGLang HiCache)
 # =============================================================================
 def chart2_offload():
-    fig = plt.figure(figsize=(11.5, 6.2), dpi=160)
+    fig = plt.figure(figsize=(11.5, 6.6), dpi=160)
     brand_lockup(
         fig,
         "STUDY 6  /  CONSTRAINED HBM EVICTION TEST (MEM=0.45, C=32)",
-        "96 GiB of idle host CPU RAM rescues coding agents 2.4x under KV eviction",
-        "One-flag CPU KV offloading lifts steady-state cache hits from 17-21% to 74-82% and cuts GPU energy per token in half.",
+        "96 GiB of idle host CPU RAM rescues coding agents 2.4x",
+        "One-flag CPU KV offloading lifts steady-state cache hits from 17-21% to 74-82% and halves GPU energy per token.",
         "Qwen3-Coder-30B-A3B-FP8 on 1x H200 (0.45 HBM cap = ~350k KV tokens), AgentX C=32 (median of 2 repeats). Spheron Research, Dec 2026.",
     )
 
     # Left: Output throughput + steady cache hit %
-    ax1 = fig.add_axes([0.075, 0.17, 0.41, 0.54])
+    ax1 = fig.add_axes([0.082, 0.175, 0.392, 0.505])
     s.style_ax(ax1)
-    ax1.set_title("Aggregate GPU output throughput (tok/s)", loc="left", fontsize=11, color=s.INK, pad=10)
+    ax1.set_title("Aggregate GPU output throughput (tok/s)", loc="left", fontsize=11.5, color=s.INK, pad=16)
 
     labels = ["vLLM 0.34\nGPU-only", "vLLM 0.34\n+ Offload 96G", "SGLang 1.0\nGPU-only", "SGLang 1.0\n+ HiCache 96G"]
     vals = [79.9, 190.2, 64.9, 161.2]
@@ -297,9 +307,9 @@ def chart2_offload():
     ax1.set_ylabel("Output tok/s per GPU", fontsize=9.5)
 
     # Right: Median TTFT (s) & Energy (J/output tok)
-    ax2 = fig.add_axes([0.565, 0.17, 0.395, 0.54])
+    ax2 = fig.add_axes([0.562, 0.175, 0.392, 0.505])
     s.style_ax(ax2)
-    ax2.set_title("Median TTFT (s) & GPU energy (J / output token)", loc="left", fontsize=11, color=s.INK, pad=10)
+    ax2.set_title("Median TTFT (s) & GPU energy (J / output token)", loc="left", fontsize=11.5, color=s.INK, pad=16)
 
     w = 0.34
     ttft_s = [14.75, 6.91, 10.91, 7.26]
@@ -331,19 +341,19 @@ def chart2_offload():
 # CHART 3: Silent Cache-Killer Ablation (C=16, full 0.90 HBM)
 # =============================================================================
 def chart3_cache_killer():
-    fig = plt.figure(figsize=(11.5, 6.2), dpi=160)
+    fig = plt.figure(figsize=(11.5, 6.6), dpi=160)
     brand_lockup(
         fig,
         "STUDY 6  /  PREFIX INVALIDATION ABLATION (C=16, FULL 0.90 HBM)",
-        "The silent cache-killer: breaking prefix reuse wipes out 75% of GPU output",
+        "Breaking prefix reuse wipes out 75% of GPU output",
         "Simulating a volatile per-turn prompt mutation (0% prefix reuse) spikes median TTFT 10-17x and collapses Goodput 13-19x.",
         "Qwen3-Coder-30B-A3B-FP8 on 1x H200 (0.90 HBM), AgentX C=16 (p<0.001 on both engines). Spheron Research, Dec 2026.",
     )
 
     # Left: Output tok/s + Goodput req/s
-    ax1 = fig.add_axes([0.075, 0.17, 0.41, 0.54])
+    ax1 = fig.add_axes([0.082, 0.175, 0.392, 0.505])
     s.style_ax(ax1)
-    ax1.set_title("GPU output throughput (tok/s) & SLO Goodput", loc="left", fontsize=11, color=s.INK, pad=10)
+    ax1.set_title("GPU output throughput (tok/s) & SLO Goodput", loc="left", fontsize=11.5, color=s.INK, pad=16)
 
     labels = ["vLLM 0.34\nCached (89%)", "vLLM 0.34\nBusted (0%)", "SGLang 1.0\nCached (94%)", "SGLang 1.0\nBusted (0%)"]
     out_v = [208.0, 48.2, 190.3, 55.1]
@@ -367,9 +377,9 @@ def chart3_cache_killer():
     ax1.set_ylabel("Output tok/s per GPU", fontsize=9.5)
 
     # Right: Median TTFT (ms) + Energy J/tok
-    ax2 = fig.add_axes([0.565, 0.17, 0.395, 0.54])
+    ax2 = fig.add_axes([0.562, 0.175, 0.392, 0.505])
     s.style_ax(ax2)
-    ax2.set_title("Median TTFT (ms) & GPU energy per output token", loc="left", fontsize=11, color=s.INK, pad=10)
+    ax2.set_title("Median TTFT (ms) & GPU energy per output token", loc="left", fontsize=11.5, color=s.INK, pad=16)
 
     ttft_v = [428.2, 4343.4, 240.9, 4187.8]
     j_v = ["2.72 J/tok", "11.00 J/tok\n(4.0x)", "2.82 J/tok", "10.04 J/tok\n(3.6x)"]
@@ -395,7 +405,7 @@ def chart3_cache_killer():
 # CHART 4: Inkling-2-Mini + DSpark k=7 Across C=4..48 (vLLM vs SGLang)
 # =============================================================================
 def chart4_dspark():
-    fig = plt.figure(figsize=(11.5, 6.2), dpi=160)
+    fig = plt.figure(figsize=(11.5, 6.6), dpi=160)
     brand_lockup(
         fig,
         "STUDY 6  /  INKLING-2-MINI + DSPARK K=7 ON 1X H200 (BF16 KV)",
@@ -407,9 +417,9 @@ def chart4_dspark():
     concs = [4, 16, 32, 48]
 
     # Left: Aggregate GPU Output Throughput (tok/s) vs Concurrency
-    ax1 = fig.add_axes([0.075, 0.17, 0.41, 0.54])
+    ax1 = fig.add_axes([0.082, 0.175, 0.392, 0.505])
     s.style_ax(ax1)
-    ax1.set_title("Aggregate GPU output throughput (tok/s)", loc="left", fontsize=11, color=s.INK, pad=10)
+    ax1.set_title("Aggregate GPU output throughput (tok/s)", loc="left", fontsize=11.5, color=s.INK, pad=16)
 
     b1 = [125.1, 199.4, 321.0, 313.4]
     b2 = [184.1, 241.1, 427.0, 345.5]
@@ -422,7 +432,7 @@ def chart4_dspark():
     ax1.plot(concs, b3, color=MID_BAR, marker="s", markersize=5.8, markeredgecolor=s.SURFACE, markeredgewidth=1.2, linewidth=1.5, linestyle="--", label="SGLang (no-spec)")
 
     ax1.annotate("427 tok/s\n(0.75 Goodput, 1.23 J/tok)", (32, 427.0), xytext=(33.5, 444), ha="center", fontsize=8.0, fontweight="bold", color=s.BLUE)
-    ax1.annotate("346 (+10%)", (48, 345.5), xytext=(49.5, 370), ha="right", fontsize=8.0, color=s.BLUE)
+    ax1.annotate("346 (+10%)", (48, 345.5), xytext=(49.5, 384), ha="right", fontsize=8.2, color=s.BLUE)
     ax1.annotate("232", (32, 232.2), xytext=(33.5, 240), fontsize=8.0, color=s.SKY)
     ax1.annotate("221 (+40%)", (48, 221.2), xytext=(38.5, 198), fontsize=8.0, color=s.SKY)
 
@@ -435,9 +445,9 @@ def chart4_dspark():
     ax1.legend(loc="upper left", fontsize=8.0, labelcolor=s.INK)
 
     # Right: Single-User AgentPerf-Local (168 turns) + AgentX C=16/C=48 per-user decode
-    ax2 = fig.add_axes([0.565, 0.17, 0.395, 0.54])
+    ax2 = fig.add_axes([0.562, 0.175, 0.392, 0.505])
     s.style_ax(ax2)
-    ax2.set_title("Per-user speed: solo AgentPerf vs. AgentX C=16 & C=48", loc="left", fontsize=11, color=s.INK, pad=10)
+    ax2.set_title("Per-user speed: solo AgentPerf vs. AgentX C=16 & C=48", loc="left", fontsize=11.5, color=s.INK, pad=16)
 
     regimes = ["AgentPerf Solo\n(e2e tok/s)", "AgentX C=16\n(p50 tok/s/user)", "AgentX C=48\n(p50 tok/s/user)"]
     x = np.arange(len(regimes))
@@ -457,7 +467,7 @@ def chart4_dspark():
             v = bar.get_height()
             ax2.text(bar.get_x() + bar.get_width() / 2, v + 8, f"{v:.0f}", ha="center", va="bottom", fontsize=8.2, fontweight="bold", color=col)
 
-    ax2.text(0 - 0.5 * w, 452, "3.08x", ha="center", fontsize=8.5, fontweight="bold", color=s.BLUE)
+    ax2.text(0 - 0.5 * w, 452, "3.07x", ha="center", fontsize=8.5, fontweight="bold", color=s.BLUE)
     ax2.text(1 - 0.5 * w, 295, "2.48x", ha="center", fontsize=8.5, fontweight="bold", color=s.BLUE)
     ax2.text(2 - 0.5 * w, 82, "+25%", ha="center", fontsize=8.2, fontweight="bold", color=s.BLUE)
 
