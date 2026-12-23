@@ -1,0 +1,13 @@
+arm,length_bucket,task,n_items,pass_pct,mean_score_pct
+B_nvfp4,128k,ALL,100,93.0,93.0
+B_nvfp4,128k,niah_multikey_3,25,96.0,96.0
+B_nvfp4,128k,niah_multivalue,25,100,100.0
+B_nvfp4,128k,ruler_qa_hotpot,25,76.0,76.0
+B_nvfp4,128k,ruler_vt,25,100,100.0
+B_nvfp4,32k,ALL,100,94.0,94.0
+B_nvfp4,32k,niah_multikey_3,25,100,100.0
+B_nvfp4,32k,niah_multivalue,25,100,100.0
+B_nvfp4,32k,ruler_qa_hotpot,25,76.0,76.0
+B_nvfp4,32k,ruler_vt,25,100,100.0
+B_nvfp4,64k_124k,ALL,40,100,99.99
+B_nvfp4,64k_124k,mrcr_8needle,40,100,99.99
