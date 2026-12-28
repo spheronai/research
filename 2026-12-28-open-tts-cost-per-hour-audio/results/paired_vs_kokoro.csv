@@ -1,0 +1,37 @@
+gpu,arm,model,baseline,baseline_model,split,metric,n_paired,arm_mean,baseline_mean,delta,ci95_lo,ci95_hi,verdict
+l40s,B_chatterbox_turbo,Chatterbox-Turbo,A_kokoro_82m,Kokoro-82M,all,wer_pp,180,9.545,6.755,2.791,1.104,4.545,Measurable loss
+l40s,B_chatterbox_turbo,Chatterbox-Turbo,A_kokoro_82m,Kokoro-82M,all,utmos,180,3.7631,3.9585,-0.1954,-0.2366,-0.1526,Measurable loss
+l40s,B_chatterbox_turbo,Chatterbox-Turbo,A_kokoro_82m,Kokoro-82M,clean,wer_pp,120,2.428,1.071,1.357,0.725,2.046,Measurable loss
+l40s,B_chatterbox_turbo,Chatterbox-Turbo,A_kokoro_82m,Kokoro-82M,clean,utmos,120,3.7779,3.9977,-0.2198,-0.273,-0.1659,Measurable loss
+l40s,B_chatterbox_turbo,Chatterbox-Turbo,A_kokoro_82m,Kokoro-82M,hard_norm,wer_pp,60,23.78,18.122,5.658,0.853,10.618,Measurable loss
+l40s,B_chatterbox_turbo,Chatterbox-Turbo,A_kokoro_82m,Kokoro-82M,hard_norm,utmos,60,3.7335,3.88,-0.1466,-0.2176,-0.0763,Measurable loss
+l40s,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,A_kokoro_82m,Kokoro-82M,all,wer_pp,180,17.786,6.755,11.031,7.454,15.227,Measurable loss
+l40s,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,A_kokoro_82m,Kokoro-82M,all,utmos,180,3.4149,3.9585,-0.5436,-0.6044,-0.4845,Measurable loss
+l40s,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,A_kokoro_82m,Kokoro-82M,clean,wer_pp,120,3.757,1.071,2.685,1.143,5.09,Measurable loss
+l40s,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,A_kokoro_82m,Kokoro-82M,clean,utmos,120,3.4443,3.9977,-0.5534,-0.6335,-0.4772,Measurable loss
+l40s,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,A_kokoro_82m,Kokoro-82M,hard_norm,wer_pp,60,45.845,18.122,27.723,19.238,37.63,Measurable loss
+l40s,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,A_kokoro_82m,Kokoro-82M,hard_norm,utmos,60,3.3561,3.88,-0.5239,-0.6079,-0.4392,Measurable loss
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,A_kokoro_82m,Kokoro-82M,all,wer_pp,180,16.571,6.755,9.816,5.999,14.51,Measurable loss
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,A_kokoro_82m,Kokoro-82M,all,utmos,180,3.2389,3.9585,-0.7196,-0.78,-0.6609,Measurable loss
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,A_kokoro_82m,Kokoro-82M,clean,wer_pp,120,4.422,1.071,3.35,0.793,7.885,Measurable loss
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,A_kokoro_82m,Kokoro-82M,clean,utmos,120,3.1942,3.9977,-0.8035,-0.87,-0.7383,Measurable loss
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,A_kokoro_82m,Kokoro-82M,hard_norm,wer_pp,60,40.87,18.122,22.748,14.666,32.757,Measurable loss
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,A_kokoro_82m,Kokoro-82M,hard_norm,utmos,60,3.3283,3.88,-0.5518,-0.6589,-0.4459,Measurable loss
+l40s,E_f5_tts_v1,F5-TTS-v1,A_kokoro_82m,Kokoro-82M,all,wer_pp,180,12.599,6.755,5.845,3.953,7.963,Measurable loss
+l40s,E_f5_tts_v1,F5-TTS-v1,A_kokoro_82m,Kokoro-82M,all,utmos,180,3.5263,3.9585,-0.4322,-0.4971,-0.3717,Measurable loss
+l40s,E_f5_tts_v1,F5-TTS-v1,A_kokoro_82m,Kokoro-82M,clean,wer_pp,120,1.953,1.071,0.882,0.308,1.527,Measurable loss
+l40s,E_f5_tts_v1,F5-TTS-v1,A_kokoro_82m,Kokoro-82M,clean,utmos,120,3.5665,3.9977,-0.4312,-0.5189,-0.3519,Measurable loss
+l40s,E_f5_tts_v1,F5-TTS-v1,A_kokoro_82m,Kokoro-82M,hard_norm,wer_pp,60,33.892,18.122,15.77,11.119,20.949,Measurable loss
+l40s,E_f5_tts_v1,F5-TTS-v1,A_kokoro_82m,Kokoro-82M,hard_norm,utmos,60,3.4458,3.88,-0.4343,-0.5291,-0.342,Measurable loss
+l40s,F_orpheus_3b,Orpheus-3B,A_kokoro_82m,Kokoro-82M,all,wer_pp,180,11.247,6.755,4.492,2.069,7.337,Measurable loss
+l40s,F_orpheus_3b,Orpheus-3B,A_kokoro_82m,Kokoro-82M,all,utmos,180,3.1436,3.9585,-0.8149,-0.8691,-0.7612,Measurable loss
+l40s,F_orpheus_3b,Orpheus-3B,A_kokoro_82m,Kokoro-82M,clean,wer_pp,120,2.679,1.071,1.607,0.881,2.458,Measurable loss
+l40s,F_orpheus_3b,Orpheus-3B,A_kokoro_82m,Kokoro-82M,clean,utmos,120,3.1406,3.9977,-0.8571,-0.9198,-0.7956,Measurable loss
+l40s,F_orpheus_3b,Orpheus-3B,A_kokoro_82m,Kokoro-82M,hard_norm,wer_pp,60,28.383,18.122,10.261,3.251,18.743,Measurable loss
+l40s,F_orpheus_3b,Orpheus-3B,A_kokoro_82m,Kokoro-82M,hard_norm,utmos,60,3.1496,3.88,-0.7304,-0.8279,-0.6348,Measurable loss
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,all,wer_pp,180,16.571,17.786,-1.215,-5.433,3.321,Inconclusive
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,all,utmos,180,3.2389,3.4149,-0.176,-0.2427,-0.1079,Measurable loss
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,clean,wer_pp,120,4.422,3.757,0.665,-3.114,5.776,Inconclusive
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,clean,utmos,120,3.1942,3.4443,-0.2501,-0.3327,-0.1668,Measurable loss
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,hard_norm,wer_pp,60,40.87,45.845,-4.975,-14.854,4.826,Inconclusive
+l40s,D_qwen3_tts_1_7b,Qwen3-TTS-1.7B,C_qwen3_tts_0_6b,Qwen3-TTS-0.6B,hard_norm,utmos,60,3.3283,3.3561,-0.0278,-0.1419,0.0842,Inconclusive
