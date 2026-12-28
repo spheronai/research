@@ -1,0 +1,10 @@
+arm,label,benchmark,accuracy_pct,mean_tokens_per_prob,tokens_per_solved,solo_tok_s,sla_spec_mode,sla_concurrency,sla_tok_s,peak_tok_s,gpu_sec_per_solved
+A_bf16,BF16 (SGLang),aime60,94.17,6070.7,6446.5,45.93,dflash,16,516.15,725.44,12.49
+A_bf16,BF16 (SGLang),lcb_v6,81.71,8652.5,10589.3,45.93,dflash,16,516.15,725.44,20.516
+A_bf16,BF16 (SGLang),mmlu_pro_hard,45.29,5428.6,11986.3,45.93,dflash,16,516.15,725.44,23.223
+B_nvfp4,NVFP4 (SGLang),aime60,94.17,6638.7,7049.7,117.69,none,16,947.93,2085.72,7.437
+B_nvfp4,NVFP4 (SGLang),lcb_v6,81.14,8880.4,10944.5,117.69,none,16,947.93,2085.72,11.546
+B_nvfp4,NVFP4 (SGLang),mmlu_pro_hard,47.33,5413.8,11438.4,117.69,none,16,947.93,2085.72,12.067
+D_gguf_q4k,INT4-Q4_K (llama.cpp),aime60,95.83,6289.2,6562.9,101.09,none,8,423.25,756.13,15.506
+D_gguf_q4k,INT4-Q4_K (llama.cpp),lcb_v6,79.43,8815.9,11099.0,101.09,none,8,423.25,756.13,26.223
+D_gguf_q4k,INT4-Q4_K (llama.cpp),mmlu_pro_hard,45.04,5245.8,11647.0,101.09,none,8,423.25,756.13,27.518

@@ -1,0 +1,10 @@
+arm,label,benchmark,benchmark_label,n_problems,n_rollouts,accuracy_pct,pass2_pct,finished_accuracy_pct,loop_pct,truncation_pct,loop_or_trunc_pct,mean_completion_tokens,median_completion_tokens
+A_bf16,BF16 (SGLang),aime60,AIME 24+25 (k=2),60,120,94.17,96.67,96.58,0.0,2.5,2.5,6070.7,4080.5
+A_bf16,BF16 (SGLang),lcb_v6,LiveCodeBench v6,175,175,81.71,81.71,91.67,0.0,10.86,10.86,8652.5,5259
+A_bf16,BF16 (SGLang),mmlu_pro_hard,MMLU-Pro Hard-393,393,393,45.29,45.29,49.72,0.0,8.91,8.91,5428.6,3745
+B_nvfp4,NVFP4 (SGLang),aime60,AIME 24+25 (k=2),60,120,94.17,95.0,97.41,0.0,3.33,3.33,6638.7,4472.0
+B_nvfp4,NVFP4 (SGLang),lcb_v6,LiveCodeBench v6,175,175,81.14,81.14,93.42,0.0,13.14,13.14,8880.4,5224
+B_nvfp4,NVFP4 (SGLang),mmlu_pro_hard,MMLU-Pro Hard-393,393,393,47.33,47.33,51.38,0.0,7.89,7.89,5413.8,3710
+D_gguf_q4k,INT4-Q4_K (llama.cpp),aime60,AIME 24+25 (k=2),60,120,95.83,96.67,99.14,0.0,3.33,3.33,6289.2,3679.0
+D_gguf_q4k,INT4-Q4_K (llama.cpp),lcb_v6,LiveCodeBench v6,175,175,79.43,79.43,92.67,0.0,14.29,14.29,8815.9,5739
+D_gguf_q4k,INT4-Q4_K (llama.cpp),mmlu_pro_hard,MMLU-Pro Hard-393,393,393,45.04,45.04,48.36,0.0,6.87,6.87,5245.8,3675

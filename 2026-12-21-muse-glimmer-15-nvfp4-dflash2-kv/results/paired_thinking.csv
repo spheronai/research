@@ -1,0 +1,7 @@
+arm,reference,benchmark,n_problems,arm_acc_pct,ref_acc_pct,delta_acc_pts,ci95_lo_pts,ci95_hi_pts,verdict,delta_loop_trunc_pts,lt_ci95_lo,lt_ci95_hi,token_ratio_vs_ref,tok_ratio_ci95_lo,tok_ratio_ci95_hi
+B_nvfp4,A_bf16,aime60,60,94.17,94.17,0.0,-3.33,3.33,no_measurable_loss,0.83,0.0,2.5,1.0936,1.0343,1.1584
+B_nvfp4,A_bf16,lcb_v6,175,81.14,81.71,-0.57,-4.57,3.43,no_measurable_loss,2.29,-1.14,5.71,1.0263,0.9888,1.0667
+B_nvfp4,A_bf16,mmlu_pro_hard,393,47.33,45.29,2.04,-1.27,5.6,no_measurable_loss,-1.02,-3.31,1.27,0.9973,0.9456,1.0503
+D_gguf_q4k,A_bf16,aime60,60,95.83,94.17,1.67,-1.67,5.0,no_measurable_loss,0.83,0.0,2.5,1.036,0.9736,1.1068
+D_gguf_q4k,A_bf16,lcb_v6,175,79.43,81.71,-2.29,-6.29,1.71,inconclusive,3.43,0.0,6.86,1.0189,0.9687,1.0703
+D_gguf_q4k,A_bf16,mmlu_pro_hard,393,45.04,45.29,-0.25,-3.56,3.05,no_measurable_loss,-2.04,-4.07,0.0,0.9663,0.9199,1.0149

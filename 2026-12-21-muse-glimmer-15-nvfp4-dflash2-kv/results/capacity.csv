@@ -1,0 +1,3 @@
+arm,label,kv_tokens_pool,max_128k_slots
+B_nvfp4,NVFP4 (SGLang),1551928,11
+C_nvfp4_kv4,NVFP4 + Hybrid NVFP4 KV (SGLang),3103808,23
